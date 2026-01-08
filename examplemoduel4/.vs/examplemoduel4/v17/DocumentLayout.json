@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kygor\\OneDrive\\Desktop\\COSC-1336\\examplemoduel4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{601B1851-92FB-4463-AB92-281DB26FA6C7}|examplemoduel4.vcxproj|C:\\Users\\kygor\\OneDrive\\Desktop\\COSC-1336\\examplemoduel4\\examplemoduel4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{601B1851-92FB-4463-AB92-281DB26FA6C7}|examplemoduel4.vcxproj|solutionrelative:examplemoduel4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "examplemoduel4.cpp",
+              "DocumentMoniker": "C:\\Users\\kygor\\OneDrive\\Desktop\\COSC-1336\\examplemoduel4\\examplemoduel4.cpp",
+              "RelativeDocumentMoniker": "examplemoduel4.cpp",
+              "ToolTip": "C:\\Users\\kygor\\OneDrive\\Desktop\\COSC-1336\\examplemoduel4\\examplemoduel4.cpp",
+              "RelativeToolTip": "examplemoduel4.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-10T17:14:16.477Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

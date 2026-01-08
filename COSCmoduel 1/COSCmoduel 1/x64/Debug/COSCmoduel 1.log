@@ -1,0 +1,6 @@
+﻿  COSCmoduel 1.cpp
+C:\Users\kygor\OneDrive\Desktop\COSC-1336\COSCmoduel 1\COSCmoduel 1.cpp(10,2): error C2065: 'message': undeclared identifier
+C:\Users\kygor\OneDrive\Desktop\COSC-1336\COSCmoduel 1\COSCmoduel 1.cpp(40,2): error C2065: 'rh': undeclared identifier
+C:\Users\kygor\OneDrive\Desktop\COSC-1336\COSCmoduel 1\COSCmoduel 1.cpp(41,2): error C2143: syntax error: missing ';' before 'return'
+C:\Users\kygor\OneDrive\Desktop\COSC-1336\COSCmoduel 1\COSCmoduel 1.cpp(47,1): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+C:\Users\kygor\OneDrive\Desktop\COSC-1336\COSCmoduel 1\COSCmoduel 1.cpp(47,4): error C2146: syntax error: missing ';' before identifier 'e'

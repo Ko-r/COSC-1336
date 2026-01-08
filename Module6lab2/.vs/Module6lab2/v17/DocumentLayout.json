@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kygor\\OneDrive\\Desktop\\COSC-1336\\Module6lab2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27BFD199-9DB7-49DE-80F8-BEB9F90B378A}|Module6lab2.vcxproj|C:\\Users\\kygor\\OneDrive\\Desktop\\COSC-1336\\Module6lab2\\Module6lab2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{27BFD199-9DB7-49DE-80F8-BEB9F90B378A}|Module6lab2.vcxproj|solutionrelative:Module6lab2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Module6lab2.cpp",
+              "DocumentMoniker": "C:\\Users\\kygor\\OneDrive\\Desktop\\COSC-1336\\Module6lab2\\Module6lab2.cpp",
+              "RelativeDocumentMoniker": "Module6lab2.cpp",
+              "ToolTip": "C:\\Users\\kygor\\OneDrive\\Desktop\\COSC-1336\\Module6lab2\\Module6lab2.cpp",
+              "RelativeToolTip": "Module6lab2.cpp",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAC8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-11T16:58:19Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

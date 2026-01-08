@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kygor\\OneDrive\\Desktop\\COSC-1336\\Module4LAB1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F6DC1276-94F5-465A-AEBC-C21F6FE961F5}|Module4LAB1.vcxproj|C:\\Users\\kygor\\OneDrive\\Desktop\\COSC-1336\\Module4LAB1\\Module4LAB1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F6DC1276-94F5-465A-AEBC-C21F6FE961F5}|Module4LAB1.vcxproj|solutionrelative:Module4LAB1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Module4LAB1.cpp",
+              "DocumentMoniker": "C:\\Users\\kygor\\OneDrive\\Desktop\\COSC-1336\\Module4LAB1\\Module4LAB1.cpp",
+              "RelativeDocumentMoniker": "Module4LAB1.cpp",
+              "ToolTip": "C:\\Users\\kygor\\OneDrive\\Desktop\\COSC-1336\\Module4LAB1\\Module4LAB1.cpp",
+              "RelativeToolTip": "Module4LAB1.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-12T05:59:11Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

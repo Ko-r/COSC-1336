@@ -1,0 +1,6 @@
+﻿  Demolab.cpp
+C:\Users\kygor\OneDrive\Desktop\COSC-1336\Demolab\Demolab.cpp(10,1): error C2065: 'caracter': undeclared identifier
+C:\Users\kygor\OneDrive\Desktop\COSC-1336\Demolab\Demolab.cpp(10,10): error C2146: syntax error: missing ';' before identifier 'type'
+C:\Users\kygor\OneDrive\Desktop\COSC-1336\Demolab\Demolab.cpp(10,10): error C2065: 'type': undeclared identifier
+C:\Users\kygor\OneDrive\Desktop\COSC-1336\Demolab\Demolab.cpp(11,2): error C2144: syntax error: 'char' should be preceded by ';'
+C:\Users\kygor\OneDrive\Desktop\COSC-1336\Demolab\Demolab.cpp(6,1): error C1075: '{': no matching token found

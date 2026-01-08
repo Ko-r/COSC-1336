@@ -1,0 +1,6 @@
+﻿Build started at 12:49 AM...
+1>------ Build started: Project: Lab Assignment 1, Configuration: Debug x64 ------
+1>Lab Assignment 1.cpp
+1>Lab Assignment 1.vcxproj -> C:\Users\kygor\OneDrive\Desktop\COSC-1336\Lab Assignment 1\x64\Debug\Lab Assignment 1.exe
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 12:49 AM and took 06.019 seconds ==========

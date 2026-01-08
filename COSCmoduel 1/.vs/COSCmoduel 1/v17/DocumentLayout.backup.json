@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kygor\\OneDrive\\Desktop\\COSC-1336\\COSCmoduel 1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CFF50229-FF20-49BD-90D0-A95C4AB86AB4}|COSCmoduel 1.vcxproj|C:\\Users\\kygor\\OneDrive\\Desktop\\COSC-1336\\COSCmoduel 1\\COSCmoduel 1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CFF50229-FF20-49BD-90D0-A95C4AB86AB4}|COSCmoduel 1.vcxproj|solutionrelative:COSCmoduel 1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "COSCmoduel 1.cpp",
+              "DocumentMoniker": "C:\\Users\\kygor\\OneDrive\\Desktop\\COSC-1336\\COSCmoduel 1\\COSCmoduel 1.cpp",
+              "RelativeDocumentMoniker": "COSCmoduel 1.cpp",
+              "ToolTip": "C:\\Users\\kygor\\OneDrive\\Desktop\\COSC-1336\\COSCmoduel 1\\COSCmoduel 1.cpp",
+              "RelativeToolTip": "COSCmoduel 1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-01T23:15:33.877Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
